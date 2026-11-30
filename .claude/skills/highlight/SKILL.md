@@ -34,6 +34,9 @@ gh api repos/<owner>/<repo>/releases/latest --jq '{tag_name,published_at}'   # m
 
 If `homepage` is set, fetch it and note what the site says the project does.
 
+If the project is published as a package, record its usage too (with the date range):
+`curl -s https://api.npmjs.org/downloads/point/last-month/<package>` for npm, or the equivalent for PyPI, crates.io, etc.
+
 Decide `filipino_made: yes/no` from the source list, or from the owner's profile (location, bio). If unclear, ask the user.
 
 `notes.md` sections: **Basics** (stats, license, language, links, `filipino_made`), **What it does**,
